@@ -13,8 +13,8 @@ export const publications = [
     video: "/videos/consensus-ds.mp4",
     links: [
       { label: "Project Page", href: "https://debojit-d.github.io/consensus-handover/" },
-      { label: "Paper (IEEE Xplore)", href: "https://ieeexplore.ieee.org/document/11696649" },
       { label: "Video", href: "https://youtu.be/zxFjl94DrLo?si=vlUwQgDcdpR0jtbN" },
+      { label: "Paper (IEEE Xplore)", href: "https://ieeexplore.ieee.org/document/11696649" },
       { label: "Code", href: "https://github.com/Debojit-D/Consensus-DS" }
     ]
   },
